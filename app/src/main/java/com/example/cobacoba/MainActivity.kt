@@ -44,7 +44,7 @@ fun Greeting(modifier: Modifier = Modifier) {
 
     Column(modifier = modifier) {
         Text(
-            text = "Welcome $name!"
+            text = "Halo $name!"
         )
         Button(onClick = { name = "Rashky" }) {
             Text("Ubah nama")
